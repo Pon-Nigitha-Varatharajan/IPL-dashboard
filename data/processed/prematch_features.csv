@@ -1,0 +1,629 @@
+id,date,season,city,venue,team1,team2,toss_winner,toss_decision,toss_winner_is_team1,venue_avg_first_innings_score,team1_win_pct_before,team2_win_pct_before,team1_form_last5,team2_form_last5,h2h_team1_win_pct_before,team1_won
+335982,2008-04-18,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,1,164.1764705882353,0.5,0.5,0.5,0.5,0.5,0
+335983,2008-04-19,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,bat,0,164.36666666666667,0.5,0.5,0.5,0.5,0.5,0
+335984,2008-04-19,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Rajasthan Royals,Rajasthan Royals,bat,0,163.38709677419354,0.5,0.5,0.5,0.5,0.5,1
+335985,2008-04-20,,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,1,169.53225806451613,0.5,0.0,0.5,0.0,0.5,0
+335987,2008-04-21,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,bat,0,157.9268292682927,0.0,0.0,0.0,0.0,0.5,1
+335989,2008-04-23,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,0,164.24489795918367,1.0,0.0,1.0,0.0,0.5,1
+335991,2008-04-25,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,0,164.36666666666667,0.0,0.0,0.0,0.0,0.5,1
+335992,2008-04-26,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,0,164.1764705882353,0.5,0.5,0.5,0.5,0.5,0
+335993,2008-04-26,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,0,164.24489795918367,1.0,1.0,1.0,1.0,0.5,1
+335995,2008-04-27,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,bat,0,164.36666666666667,0.3333333333333333,1.0,0.3333333333333333,1.0,0.5,1
+335996,2008-04-28,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,0,164.1764705882353,0.3333333333333333,1.0,0.3333333333333333,1.0,0.5,0
+335997,2008-04-29,,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,1,161.69117647058823,0.5,0.0,0.5,0.0,0.5,0
+335998,2008-04-30,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,163.38709677419354,0.5,0.25,0.5,0.25,0.5,1
+336000,2008-05-01,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,1,157.9268292682927,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.5,1
+336001,2008-05-02,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,bat,1,164.24489795918367,1.0,0.6666666666666666,1.0,0.6666666666666666,0.5,0
+336003,2008-05-03,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab,bat,1,164.36666666666667,0.5,0.25,0.5,0.25,0.5,1
+336004,2008-05-04,,Mumbai,Dr DY Patil Sports Academy,Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,0,156.0,0.25,0.75,0.25,0.75,0.5,1
+336005,2008-05-04,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,0,157.9268292682927,0.75,0.8,0.75,0.8,0.5,1
+336006,2008-05-05,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,0,164.1764705882353,0.2,0.6,0.2,0.6,0.5,0
+336008,2008-05-07,,Mumbai,Dr DY Patil Sports Academy,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,1,156.0,0.4,0.8,0.4,0.8,0.5,1
+336009,2008-05-08,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Chennai Super Kings,Chennai Super Kings,field,0,163.38709677419354,0.6,0.6666666666666666,0.6,0.6,1.0,0
+336010,2008-05-08,,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,1,161.69117647058823,0.2,0.16666666666666666,0.2,0.2,1.0,1
+336013,2008-05-10,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kings XI Punjab,Kings XI Punjab,field,0,164.24489795918367,0.7142857142857143,0.6666666666666666,0.6,0.8,1.0,1
+336015,2008-05-11,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Daredevils,Rajasthan Royals,field,1,157.9268292682927,0.6666666666666666,0.5,0.8,0.4,0.0,1
+336016,2008-05-12,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,0,164.36666666666667,0.5714285714285714,0.14285714285714285,0.8,0.0,1.0,1
+336017,2008-05-13,,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,bat,1,161.69117647058823,0.3333333333333333,0.42857142857142855,0.2,0.4,0.5,1
+336018,2008-05-14,,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,1,169.53225806451613,0.5,0.75,0.6,0.6,0.0,1
+336021,2008-05-16,,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,1,169.53225806451613,0.5714285714285714,0.42857142857142855,0.8,0.4,1.0,1
+336022,2008-05-17,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils,bat,1,163.38709677419354,0.375,0.625,0.2,0.8,0.0,0
+336023,2008-05-17,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,157.9268292682927,0.7142857142857143,0.125,0.8,0.0,1.0,1
+336025,2008-05-18,,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,1,161.69117647058823,0.375,0.6666666666666666,0.4,0.4,0.0,0
+336026,2008-05-19,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils,field,0,164.1764705882353,0.1111111111111111,0.3333333333333333,0.0,0.0,0.0,0
+336027,2008-05-20,,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,0,161.69117647058823,0.3333333333333333,0.75,0.4,0.8,0.0,0
+336028,2008-05-21,,Mumbai,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,Mumbai Indians,field,1,169.53225806451613,0.625,0.6666666666666666,1.0,0.8,0.0,0
+336029,2008-05-21,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,0,164.24489795918367,0.7,0.1,0.6,0.0,1.0,0
+336032,2008-05-24,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Mumbai Indians,Delhi Daredevils,field,1,163.38709677419354,0.4,0.5555555555555556,0.2,0.8,0.0,1
+336033,2008-05-24,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,0,164.24489795918367,0.6363636363636364,0.7777777777777778,0.6,0.8,0.0,0
+336035,2008-05-25,,Kolkata,Eden Gardens,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab,bat,0,161.69117647058823,0.3,0.7,0.4,0.8,0.0,1
+336036,2008-05-26,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,1,157.9268292682927,0.8,0.5,0.8,0.6,0.0,1
+336012,2008-05-28,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,0,164.1764705882353,0.18181818181818182,0.45454545454545453,0.2,0.4,1.0,0
+336019,2008-05-28,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,0,164.36666666666667,0.6363636363636364,0.8181818181818182,0.6,1.0,0.0,1
+336038,2008-05-30,,Mumbai,Wankhede Stadium,Delhi Daredevils,Rajasthan Royals,Delhi Daredevils,field,1,169.53225806451613,0.45454545454545453,0.75,0.4,0.8,0.5,0
+336039,2008-05-31,,Mumbai,Wankhede Stadium,Chennai Super Kings,Kings XI Punjab,Kings XI Punjab,bat,0,169.53225806451613,0.5833333333333334,0.6666666666666666,0.4,0.8,1.0,1
+336040,2008-06-01,,Mumbai,Dr DY Patil Sports Academy,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,0,156.0,0.6153846153846154,0.7692307692307693,0.4,0.8,0.0,0
+392181,2009-04-18,,Cape Town,Newlands,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,1,138.2,0.5714285714285714,0.5,0.4,0.4,0.5,0
+392182,2009-04-18,,Cape Town,Newlands,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,1,138.2,0.16666666666666666,0.7857142857142857,0.2,0.8,0.0,1
+392183,2009-04-19,,Cape Town,Newlands,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils,field,1,138.2,0.4166666666666667,0.6153846153846154,0.4,0.6,0.0,1
+392185,2009-04-20,,Port Elizabeth,St George's Park,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,0,162.0,0.23076923076923078,0.5333333333333333,0.4,0.2,0.5,0
+392186,2009-04-21,,Durban,Kingsmead,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,0,147.83333333333334,0.5714285714285714,0.36363636363636365,0.4,0.4,0.5,0
+392189,2009-04-23,,Durban,Kingsmead,Chennai Super Kings,Delhi Daredevils,Delhi Daredevils,bat,0,147.83333333333334,0.5625,0.46153846153846156,0.4,0.6,0.5,0
+392190,2009-04-23,,Cape Town,Newlands,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,1,138.2,0.4166666666666667,0.7333333333333333,0.4,0.6,0.0,0
+392191,2009-04-24,,Durban,Kingsmead,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore,bat,1,147.83333333333334,0.21428571428571427,0.5333333333333333,0.4,0.2,0.0,0
+392194,2009-04-26,,Port Elizabeth,St George's Park,Royal Challengers Bangalore,Delhi Daredevils,Royal Challengers Bangalore,bat,1,162.0,0.2,0.5,0.4,0.8,0.0,0
+392195,2009-04-26,,Cape Town,Newlands,Kings XI Punjab,Rajasthan Royals,Kings XI Punjab,bat,1,138.2,0.5625,0.75,0.4,0.6,0.5,1
+392197,2009-04-27,,Port Elizabeth,St George's Park,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,0,162.0,0.38461538461538464,0.5384615384615384,0.4,0.4,0.0,0
+392198,2009-04-28,,Centurion,SuperSport Park,Delhi Daredevils,Rajasthan Royals,Delhi Daredevils,bat,1,155.25,0.5333333333333333,0.7058823529411765,0.8,0.6,0.3333333333333333,0
+392199,2009-04-29,,Durban,Kingsmead,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,0,147.83333333333334,0.1875,0.35714285714285715,0.2,0.4,0.0,1
+392200,2009-04-29,,Durban,Kingsmead,Kings XI Punjab,Mumbai Indians,Kings XI Punjab,bat,1,147.83333333333334,0.5882352941176471,0.5714285714285714,0.4,0.6,1.0,1
+392202,2009-04-30,,Centurion,SuperSport Park,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,0,155.25,0.5294117647058824,0.7222222222222222,0.4,0.6,0.0,1
+392203,2009-05-01,,East London,Buffalo Park,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,0,132.0,0.3333333333333333,0.5333333333333333,0.4,0.6,0.0,0
+392204,2009-05-01,,Durban,Kingsmead,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore,bat,1,147.83333333333334,0.23529411764705882,0.6111111111111112,0.4,0.6,0.0,1
+392206,2009-05-02,,Johannesburg,New Wanderers Stadium,Chennai Super Kings,Delhi Daredevils,Delhi Daredevils,field,0,143.0,0.5555555555555556,0.5,0.4,0.6,0.3333333333333333,1
+392207,2009-05-03,,Port Elizabeth,St George's Park,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,bat,0,162.0,0.5789473684210527,0.3125,0.6,0.2,0.3333333333333333,1
+392208,2009-05-03,,Johannesburg,New Wanderers Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,0,143.0,0.2777777777777778,0.5625,0.4,0.8,0.5,1
+392210,2009-05-05,,Durban,Kingsmead,Kings XI Punjab,Rajasthan Royals,Kings XI Punjab,field,1,147.83333333333334,0.6,0.6842105263157895,0.8,0.4,0.6666666666666666,0
+392211,2009-05-05,,Durban,Kingsmead,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,bat,0,147.83333333333334,0.47058823529411764,0.29411764705882354,0.6,0.0,0.0,1
+392213,2009-05-07,,Centurion,SuperSport Park,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,0,155.25,0.3157894736842105,0.7,0.6,0.6,0.3333333333333333,0
+392214,2009-05-07,,Centurion,SuperSport Park,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,1,155.25,0.5789473684210527,0.5714285714285714,0.6,0.6,1.0,1
+392215,2009-05-08,,East London,Buffalo Park,Delhi Daredevils,Mumbai Indians,Mumbai Indians,bat,0,132.0,0.5,0.5294117647058824,0.6,0.6,0.5,1
+392217,2009-05-09,,Kimberley,De Beers Diamond Oval,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,0,140.0,0.6,0.7142857142857143,0.8,0.6,0.25,1
+392218,2009-05-10,,Port Elizabeth,St George's Park,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,0,162.0,0.3,0.5,0.6,0.4,0.6666666666666666,0
+392219,2009-05-10,,Johannesburg,New Wanderers Stadium,Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils,field,1,143.0,0.5263157894736842,0.2777777777777778,0.6,0.0,0.5,1
+392221,2009-05-12,,Centurion,SuperSport Park,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,1,155.25,0.2857142857142857,0.2631578947368421,0.6,0.0,0.3333333333333333,1
+392222,2009-05-12,,Centurion,SuperSport Park,Kings XI Punjab,Mumbai Indians,Kings XI Punjab,bat,1,155.25,0.5454545454545454,0.5263157894736842,0.4,0.4,1.0,0
+392224,2009-05-14,,Durban,Kingsmead,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,0,147.83333333333334,0.3181818181818182,0.6190476190476191,0.6,0.8,0.3333333333333333,1
+392225,2009-05-14,,Durban,Kingsmead,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,0,147.83333333333334,0.55,0.6818181818181818,0.6,0.6,0.5,0
+392226,2009-05-15,,Bloemfontein,OUTsurance Oval,Delhi Daredevils,Kings XI Punjab,Kings XI Punjab,field,0,135.0,0.55,0.5217391304347826,0.6,0.2,0.3333333333333333,0
+392227,2009-05-16,,Port Elizabeth,St George's Park,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,0,162.0,0.5909090909090909,0.5238095238095238,0.8,0.4,0.3333333333333333,1
+392230,2009-05-17,,Bloemfontein,OUTsurance Oval,Delhi Daredevils,Rajasthan Royals,Delhi Daredevils,bat,1,135.0,0.5238095238095238,0.6956521739130435,0.6,0.6,0.25,1
+392231,2009-05-18,,Centurion,SuperSport Park,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,1,155.25,0.6086956521739131,0.25,0.8,0.0,1.0,0
+392232,2009-05-19,,Johannesburg,New Wanderers Stadium,Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils,bat,0,143.0,0.34782608695652173,0.5454545454545454,0.6,0.8,0.0,1
+392233,2009-05-20,,Durban,Kingsmead,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,1,147.83333333333334,0.2857142857142857,0.6666666666666666,0.2,0.6,0.0,1
+392234,2009-05-20,,Durban,Kingsmead,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,1,147.83333333333334,0.5833333333333334,0.5416666666666666,0.6,0.4,1.0,1
+392235,2009-05-21,,Centurion,SuperSport Park,Delhi Daredevils,Mumbai Indians,Delhi Daredevils,field,1,155.25,0.5217391304347826,0.5,0.6,0.4,0.6666666666666666,1
+392238,2009-05-23,,Johannesburg,New Wanderers Stadium,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,1,143.0,0.375,0.6,0.6,0.6,0.5,1
+419107,2010-03-13,,Mumbai,Brabourne Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,1,180.6,0.4782608695652174,0.64,0.4,0.4,0.3333333333333333,1
+419108,2010-03-13,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,0,164.36666666666667,0.52,0.5416666666666666,0.2,0.6,0.75,0
+419109,2010-03-14,,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,1,161.69117647058823,0.3181818181818182,0.4,0.4,0.8,0.5,1
+419111,2010-03-15,,Ahmedabad,"Sardar Patel Stadium, Motera",Rajasthan Royals,Delhi Daredevils,Delhi Daredevils,field,0,164.54545454545453,0.6153846153846154,0.56,0.2,0.6,0.6,0
+419112,2010-03-16,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,bat,0,164.1764705882353,0.38461538461538464,0.5,0.8,0.2,0.25,1
+419113,2010-03-16,,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,0,161.69117647058823,0.34782608695652173,0.5769230769230769,0.6,0.4,0.3333333333333333,0
+419114,2010-03-17,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Mumbai Indians,Delhi Daredevils,field,1,163.38709677419354,0.5769230769230769,0.5,0.8,0.4,0.75,0
+419115,2010-03-18,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,1,164.1764705882353,0.4074074074074074,0.5925925925925926,0.8,0.2,0.25,1
+419116,2010-03-19,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Chennai Super Kings,Delhi Daredevils,bat,1,163.38709677419354,0.5555555555555556,0.5925925925925926,0.6,0.6,0.5,0
+419118,2010-03-20,,Ahmedabad,"Sardar Patel Stadium, Motera",Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,1,164.54545454545453,0.5714285714285714,0.3333333333333333,0.0,0.6,0.75,1
+419119,2010-03-20,,Mumbai,Brabourne Stadium,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,1,180.6,0.52,0.42857142857142855,0.4,0.8,0.5,0
+419121,2010-03-21,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,field,1,164.24489795918367,0.6071428571428571,0.48148148148148145,0.6,0.2,1.0,0
+419122,2010-03-22,,Mumbai,Brabourne Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,0,180.6,0.5,0.32,0.4,0.6,1.0,1
+419123,2010-03-23,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,0,164.1764705882353,0.4482758620689655,0.5862068965517241,0.8,0.6,0.6,1
+419124,2010-03-24,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Rajasthan Royals,Kings XI Punjab,field,1,164.36666666666667,0.5,0.5862068965517241,0.4,0.2,0.5,0
+419125,2010-03-25,,Mumbai,Brabourne Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,1,180.6,0.5185185185185185,0.5666666666666667,0.6,0.4,0.5,1
+419128,2010-03-25,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,Royal Challengers Bangalore,field,1,164.1764705882353,0.4666666666666667,0.5357142857142857,0.8,0.6,0.25,0
+419127,2010-03-27,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,bat,0,164.36666666666667,0.4827586206896552,0.3076923076923077,0.2,0.4,0.5,0
+419129,2010-03-28,,Ahmedabad,"Sardar Patel Stadium, Motera",Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,1,164.54545454545453,0.6,0.5483870967741935,0.4,0.4,0.6,1
+419131,2010-03-29,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils,bat,1,163.38709677419354,0.5517241379310345,0.3333333333333333,0.6,0.4,0.6666666666666666,1
+419132,2010-03-30,,Mumbai,Brabourne Stadium,Mumbai Indians,Kings XI Punjab,Mumbai Indians,field,1,180.6,0.5357142857142857,0.4666666666666667,0.8,0.2,0.25,1
+419133,2010-03-31,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,0,164.24489795918367,0.53125,0.45161290322580644,0.2,0.8,0.3333333333333333,1
+419134,2010-03-31,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Rajasthan Royals,Delhi Daredevils,bat,1,163.38709677419354,0.5666666666666667,0.6129032258064516,0.6,0.6,0.5,1
+419136,2010-04-02,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab,bat,1,164.36666666666667,0.45161290322580644,0.4375,0.2,0.6,0.6,0
+419137,2010-04-03,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,1,164.24489795918367,0.5454545454545454,0.59375,0.2,0.6,0.3333333333333333,1
+419139,2010-04-04,,Kolkata,Eden Gardens,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders,bat,1,161.69117647058823,0.32142857142857145,0.4375,0.2,0.2,0.6,0
+419140,2010-04-04,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Royal Challengers Bangalore,Delhi Daredevils,bat,1,163.38709677419354,0.5806451612903226,0.45454545454545453,0.6,0.6,0.8,1
+419142,2010-04-06,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,1,164.24489795918367,0.5588235294117647,0.5517241379310345,0.4,0.8,0.4,1
+419143,2010-04-07,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,bat,0,157.9268292682927,0.5757575757575758,0.45454545454545453,0.6,0.2,0.6,1
+419144,2010-04-07,,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,bat,1,161.69117647058823,0.3103448275862069,0.59375,0.2,0.8,0.25,1
+419146,2010-04-09,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Mumbai Indians,Mumbai Indians,bat,0,164.36666666666667,0.4411764705882353,0.5333333333333333,0.2,0.6,0.6,1
+419148,2010-04-10,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,1,164.1764705882353,0.4411764705882353,0.3333333333333333,0.4,0.4,0.4,1
+419149,2010-04-11,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils,bat,1,163.38709677419354,0.5757575757575758,0.45714285714285713,0.8,0.4,0.4,0
+419150,2010-04-11,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,1,157.9268292682927,0.5882352941176471,0.5161290322580645,0.6,0.6,0.5,0
+419152,2010-04-13,,Mumbai,Brabourne Stadium,Mumbai Indians,Delhi Daredevils,Mumbai Indians,bat,1,180.6,0.53125,0.5588235294117647,0.6,0.6,0.4,1
+419153,2010-04-13,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,0,164.24489795918367,0.5714285714285714,0.3225806451612903,0.6,0.4,0.75,1
+419154,2010-04-14,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,1,157.9268292682927,0.5714285714285714,0.45714285714285713,0.4,0.4,0.6,0
+419155,2010-04-15,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,bat,1,164.24489795918367,0.5833333333333334,0.5428571428571428,0.8,0.4,0.6,0
+419157,2010-04-17,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,1,164.1764705882353,0.4722222222222222,0.5454545454545454,0.6,0.6,0.6,0
+419158,2010-04-17,,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,0,161.69117647058823,0.3125,0.5555555555555556,0.2,0.2,0.2,1
+419159,2010-04-18,,Dharamsala,Himachal Pradesh Cricket Association Stadium,Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,field,0,172.71428571428572,0.4722222222222222,0.5675675675675675,0.6,0.8,0.16666666666666666,0
+419161,2010-04-19,,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,0,161.69117647058823,0.3333333333333333,0.5588235294117647,0.4,0.6,0.0,1
+419162,2010-04-21,,Mumbai,Dr DY Patil Sports Academy,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,0,156.0,0.4594594594594595,0.5428571428571428,0.6,0.6,0.5,0
+419165,2010-04-25,,Mumbai,Dr DY Patil Sports Academy,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,1,156.0,0.5789473684210527,0.5555555555555556,0.8,0.8,0.5,1
+501198,2011-04-08,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,1,164.24489795918367,0.5897435897435898,0.35294117647058826,0.8,0.6,0.8,1
+501201,2011-04-10,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Mumbai Indians,Delhi Daredevils,bat,1,163.38709677419354,0.5555555555555556,0.5405405405405406,0.4,0.6,0.5,0
+501204,2011-04-12,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Daredevils,Delhi Daredevils,bat,0,157.9268292682927,0.5405405405405406,0.5405405405405406,0.2,0.2,0.42857142857142855,1
+501205,2011-04-12,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,0,164.1764705882353,0.4473684210526316,0.5526315789473685,0.4,0.6,0.42857142857142855,0
+501206,2011-04-13,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Chennai Super Kings,Kings XI Punjab,field,1,164.36666666666667,0.4594594594594595,0.6,0.6,0.8,0.14285714285714285,1
+501209,2011-04-15,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,0,157.9268292682927,0.5526315789473685,0.34285714285714286,0.4,0.4,0.6666666666666666,0
+501211,2011-04-16,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,1,164.24489795918367,0.5853658536585366,0.4358974358974359,0.6,0.4,0.42857142857142855,1
+501214,2011-04-17,,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,1,161.69117647058823,0.3611111111111111,0.5384615384615384,0.6,0.2,0.42857142857142855,1
+501220,2011-04-21,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,0,164.36666666666667,0.47368421052631576,0.525,0.6,0.2,0.3333333333333333,1
+501221,2011-04-22,,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,0,169.53225806451613,0.5641025641025641,0.5952380952380952,0.6,0.8,0.42857142857142855,1
+501222,2011-04-22,,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,161.69117647058823,0.3783783783783784,0.425,0.8,0.2,0.5,0
+501223,2011-04-23,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kings XI Punjab,Kings XI Punjab,field,0,163.38709677419354,0.5263157894736842,0.48717948717948717,0.2,0.8,0.3333333333333333,1
+501227,2011-04-26,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,163.38709677419354,0.5384615384615384,0.43902439024390244,0.4,0.2,0.8333333333333334,0
+501230,2011-04-28,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils,field,1,163.38709677419354,0.525,0.3684210526315789,0.4,0.6,0.6,0
+501231,2011-04-29,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,1,157.9268292682927,0.5121951219512195,0.575,0.2,0.8,0.4,1
+501234,2011-04-30,,Kolkata,Eden Gardens,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders,field,1,161.69117647058823,0.38461538461538464,0.475,0.6,0.6,0.5,1
+501237,2011-05-02,,Mumbai,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,Kings XI Punjab,field,0,169.53225806451613,0.5609756097560976,0.4634146341463415,0.6,0.4,0.3333333333333333,1
+501240,2011-05-04,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,0,164.24489795918367,0.5813953488372093,0.5238095238095238,0.6,0.4,0.42857142857142855,1
+501244,2011-05-06,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,0,164.1764705882353,0.4523809523809524,0.4523809523809524,0.4,0.4,0.5,1
+501245,2011-05-07,,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,0,161.69117647058823,0.4,0.5909090909090909,0.8,0.6,0.16666666666666666,1
+501246,2011-05-07,,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,0,169.53225806451613,0.5714285714285714,0.5121951219512195,0.8,0.2,0.5714285714285714,1
+501249,2011-05-09,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,1,157.9268292682927,0.5116279069767442,0.5777777777777777,0.2,0.4,0.5,0
+501251,2011-05-10,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,0,164.36666666666667,0.4418604651162791,0.5813953488372093,0.2,0.8,0.5714285714285714,1
+501252,2011-05-11,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,157.9268292682927,0.5,0.46511627906976744,0.2,0.6,0.5,0
+501253,2011-05-12,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,bat,1,164.24489795918367,0.5869565217391305,0.5,0.6,0.2,0.5,1
+501255,2011-05-14,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,1,164.1764705882353,0.4772727272727273,0.4146341463414634,0.8,0.8,0.5714285714285714,1
+501257,2011-05-15,,Dharamsala,Himachal Pradesh Cricket Association Stadium,Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,0,172.71428571428572,0.45454545454545453,0.4883720930232558,0.2,0.2,0.5714285714285714,1
+501260,2011-05-17,,Dharamsala,Himachal Pradesh Cricket Association Stadium,Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab,bat,1,172.71428571428572,0.4666666666666667,0.4888888888888889,0.4,1.0,0.42857142857142855,1
+501263,2011-05-20,,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,1,169.53225806451613,0.5681818181818182,0.4888888888888889,0.6,0.2,0.5,0
+501266,2011-05-22,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,1,164.1764705882353,0.4782608695652174,0.5957446808510638,0.8,0.6,0.5,1
+501267,2011-05-22,,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,0,161.69117647058823,0.40476190476190477,0.5555555555555556,0.6,0.4,0.16666666666666666,0
+501268,2011-05-24,,Mumbai,Wankhede Stadium,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,0,169.53225806451613,0.48936170212765956,0.5833333333333334,0.8,0.6,0.5555555555555556,0
+501269,2011-05-25,,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,1,169.53225806451613,0.5652173913043478,0.3953488372093023,0.6,0.6,0.8571428571428571,1
+501270,2011-05-27,,Chennai,"MA Chidambaram Stadium, Chepauk",Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,0,164.24489795918367,0.4791666666666667,0.574468085106383,0.6,0.6,0.375,1
+501271,2011-05-28,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,1,164.24489795918367,0.5918367346938775,0.4897959183673469,0.6,0.6,0.5,1
+548306,2012-04-04,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,0,164.24489795918367,0.6,0.5625,0.8,0.4,0.5,0
+548307,2012-04-05,,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Daredevils,Delhi Daredevils,field,0,161.69117647058823,0.38636363636363635,0.4772727272727273,0.4,0.0,0.5,0
+548309,2012-04-06,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,field,0,157.9268292682927,0.5,0.4782608695652174,0.4,0.6,0.5714285714285714,1
+548310,2012-04-07,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils,field,0,164.1764705882353,0.48,0.4888888888888889,0.4,0.2,0.2857142857142857,1
+548312,2012-04-08,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,0,157.9268292682927,0.5106382978723404,0.37777777777777777,0.4,0.2,0.5,1
+548315,2012-04-10,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,1,164.1764705882353,0.49019607843137253,0.3695652173913043,0.6,0.0,0.625,0
+548316,2012-04-10,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Chennai Super Kings,Delhi Daredevils,field,1,163.38709677419354,0.4782608695652174,0.5882352941176471,0.2,0.6,0.42857142857142855,1
+548317,2012-04-11,,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,0,169.53225806451613,0.5714285714285714,0.5208333333333334,0.6,0.6,0.42857142857142855,1
+548318,2012-04-12,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,0,164.24489795918367,0.5769230769230769,0.4807692307692308,0.4,0.4,0.5454545454545454,1
+548320,2012-04-13,,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,0,161.69117647058823,0.3829787234042553,0.5102040816326531,0.2,0.6,0.4444444444444444,1
+548323,2012-04-15,,Kolkata,Eden Gardens,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders,field,1,161.69117647058823,0.3958333333333333,0.46808510638297873,0.4,0.6,0.5714285714285714,0
+548324,2012-04-15,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,0,164.1764705882353,0.4716981132075472,0.5,0.4,0.6,0.5714285714285714,0
+548325,2012-04-16,,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,0,169.53225806451613,0.58,0.48936170212765956,0.8,0.4,0.625,0
+548328,2012-04-18,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab,bat,1,164.36666666666667,0.4791666666666667,0.3877551020408163,0.8,0.4,0.5,0
+548331,2012-04-20,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,164.36666666666667,0.46938775510204084,0.46296296296296297,0.6,0.2,0.5,0
+548332,2012-04-21,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,0,164.24489795918367,0.5849056603773585,0.5098039215686274,0.6,0.6,0.5555555555555556,1
+548334,2012-04-22,,Mumbai,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,Mumbai Indians,bat,1,169.53225806451613,0.5686274509803921,0.46,0.6,0.4,0.375,0
+548336,2012-04-23,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,1,157.9268292682927,0.5,0.4727272727272727,0.4,0.4,0.5,0
+548339,2012-04-25,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Mumbai Indians,Kings XI Punjab,bat,1,164.36666666666667,0.47058823529411764,0.5576923076923077,0.4,0.4,0.6666666666666666,0
+548342,2012-04-27,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Mumbai Indians,Mumbai Indians,field,0,163.38709677419354,0.5,0.5660377358490566,0.6,0.6,0.4444444444444444,1
+548343,2012-04-28,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kings XI Punjab,Kings XI Punjab,bat,0,164.24489795918367,0.5925925925925926,0.46153846153846156,0.6,0.4,0.75,0
+548344,2012-04-28,,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,1,161.69117647058823,0.4,0.48214285714285715,0.6,0.4,0.4444444444444444,1
+548345,2012-04-29,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Rajasthan Royals,Delhi Daredevils,bat,1,163.38709677419354,0.5102040816326531,0.49056603773584906,0.8,0.2,0.5,1
+548347,2012-04-30,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,1,164.24489795918367,0.5818181818181818,0.4117647058823529,0.4,0.8,0.7142857142857143,0
+548349,2012-05-01,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Daredevils,Rajasthan Royals,bat,1,157.9268292682927,0.48148148148148145,0.52,0.2,0.8,0.4444444444444444,0
+548350,2012-05-02,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,0,164.1764705882353,0.47368421052631576,0.4716981132075472,0.4,0.4,0.5555555555555556,0
+548354,2012-05-05,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,bat,0,164.36666666666667,0.48148148148148145,0.4727272727272727,0.6,0.2,0.375,0
+548355,2012-05-06,,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,1,169.53225806451613,0.5555555555555556,0.5714285714285714,0.4,0.4,0.5555555555555556,1
+548357,2012-05-07,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils,bat,1,163.38709677419354,0.5294117647058824,0.4230769230769231,1.0,0.8,0.5714285714285714,0
+548360,2012-05-09,,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,169.53225806451613,0.5636363636363636,0.46551724137931033,0.4,0.4,0.5555555555555556,0
+548361,2012-05-10,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,0,157.9268292682927,0.48214285714285715,0.5614035087719298,0.2,0.4,0.4,0
+548363,2012-05-12,,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,0,161.69117647058823,0.4339622641509434,0.5535714285714286,0.8,0.4,0.125,0
+548364,2012-05-12,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,field,1,164.24489795918367,0.5689655172413793,0.5192307692307693,0.4,0.8,0.5,1
+548367,2012-05-14,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,0,164.1764705882353,0.4745762711864407,0.5614035087719298,0.6,0.6,0.5,0
+548368,2012-05-14,,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,0,161.69117647058823,0.42592592592592593,0.576271186440678,0.8,0.4,0.375,0
+548369,2012-05-15,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kings XI Punjab,Kings XI Punjab,bat,0,163.38709677419354,0.5094339622641509,0.4727272727272727,0.6,0.6,0.375,1
+548370,2012-05-16,,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,1,169.53225806451613,0.5689655172413793,0.41818181818181815,0.6,0.6,0.8888888888888888,0
+548371,2012-05-17,,Dharamsala,Himachal Pradesh Cricket Association Stadium,Kings XI Punjab,Chennai Super Kings,Kings XI Punjab,field,1,172.71428571428572,0.4642857142857143,0.5833333333333334,0.4,0.6,0.3333333333333333,1
+548372,2012-05-17,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Royal Challengers Bangalore,Delhi Daredevils,field,1,163.38709677419354,0.5185185185185185,0.4666666666666667,0.6,0.4,0.625,0
+548374,2012-05-19,,Dharamsala,Himachal Pradesh Cricket Association Stadium,Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,0,172.71428571428572,0.47368421052631576,0.509090909090909,0.6,0.4,0.5555555555555556,0
+548377,2012-05-20,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,1,157.9268292682927,0.47368421052631576,0.559322033898305,0.2,0.6,0.5,0
+548378,2012-05-22,,Pune,Subrata Roy Sahara Stadium,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,bat,0,162.0,0.5178571428571429,0.42857142857142855,0.4,0.6,0.5,0
+548379,2012-05-23,,Bangalore,M Chinnaswamy Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,0,164.1764705882353,0.5737704918032787,0.5666666666666667,0.6,0.6,0.4,1
+548380,2012-05-25,,Chennai,"MA Chidambaram Stadium, Chepauk",Delhi Daredevils,Chennai Super Kings,Delhi Daredevils,field,1,164.24489795918367,0.5087719298245614,0.5806451612903226,0.4,0.8,0.4444444444444444,0
+548381,2012-05-27,,Chennai,"MA Chidambaram Stadium, Chepauk",Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,0,164.24489795918367,0.43859649122807015,0.5873015873015873,0.6,0.8,0.3333333333333333,1
+597998,2013-04-03,,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,field,1,161.69117647058823,0.4482758620689655,0.5,0.6,0.4,0.5555555555555556,1
+597999,2013-04-04,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,0,164.1764705882353,0.47540983606557374,0.5573770491803278,0.4,0.6,0.45454545454545453,1
+598001,2013-04-06,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Rajasthan Royals,Rajasthan Royals,bat,0,163.38709677419354,0.4915254237288136,0.46551724137931033,0.2,0.2,0.6,0
+598002,2013-04-06,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,0,164.24489795918367,0.578125,0.5483870967741935,0.6,0.4,0.45454545454545453,0
+598004,2013-04-07,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,0,158.75,0.5,0.4838709677419355,0.5,0.6,0.5,1
+598005,2013-04-08,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,0,157.9268292682927,0.4745762711864407,0.4576271186440678,0.4,0.8,0.5,1
+598006,2013-04-09,,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,Mumbai Indians,bat,1,169.53225806451613,0.5555555555555556,0.48333333333333334,0.4,0.2,0.5,1
+598048,2013-04-09,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,0,164.1764705882353,0.47619047619047616,1.0,0.6,1.0,0.0,1
+598007,2013-04-10,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,field,0,164.36666666666667,0.46551724137931033,0.5692307692307692,0.4,0.4,0.4,0
+598008,2013-04-11,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,1,164.1764705882353,0.484375,0.45,0.6,0.8,0.5,1
+598010,2013-04-12,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Sunrisers Hyderabad,Delhi Daredevils,bat,1,163.38709677419354,0.47540983606557374,0.5,0.0,0.5,0.5,0
+598012,2013-04-13,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,1,164.24489795918367,0.5757575757575758,0.49230769230769234,0.6,0.8,0.5833333333333334,1
+598013,2013-04-14,,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,1,161.69117647058823,0.4426229508196721,0.6666666666666666,0.6,0.6666666666666666,0.5,1
+598014,2013-04-14,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kings XI Punjab,Rajasthan Royals,field,1,157.9268292682927,0.48333333333333334,0.4576271186440678,0.6,0.2,0.6666666666666666,1
+598016,2013-04-16,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,0,164.36666666666667,0.45,0.45161290322580644,0.2,0.6,0.4444444444444444,1
+598017,2013-04-16,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,Royal Challengers Bangalore,field,1,164.1764705882353,0.48484848484848486,0.46774193548387094,0.6,0.0,0.4444444444444444,1
+598019,2013-04-17,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,1,157.9268292682927,0.4918032786885246,0.5625,0.6,0.6,0.4444444444444444,1
+598020,2013-04-18,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Chennai Super Kings,Chennai Super Kings,bat,0,163.38709677419354,0.4603174603174603,0.582089552238806,0.0,0.6,0.4,0
+598021,2013-04-19,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,bat,0,158.75,0.5,0.45901639344262296,0.5,0.4,0.5,1
+598022,2013-04-20,,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,1,161.69117647058823,0.4444444444444444,0.5882352941176471,0.4,0.6,0.4,0
+598023,2013-04-20,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,1,164.1764705882353,0.4925373134328358,0.5,0.6,0.8,0.5555555555555556,1
+598024,2013-04-21,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Mumbai Indians,Mumbai Indians,bat,0,163.38709677419354,0.453125,0.5538461538461539,0.0,0.4,0.45454545454545453,1
+598026,2013-04-22,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,0,164.24489795918367,0.5942028985507246,0.49206349206349204,0.8,0.8,0.6363636363636364,1
+598059,2013-04-23,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kings XI Punjab,Kings XI Punjab,field,0,163.38709677419354,0.46153846153846156,0.45161290322580644,0.2,0.2,0.5,0
+598029,2013-04-24,,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,1,161.69117647058823,0.4375,0.5454545454545454,0.2,0.4,0.2,0
+598030,2013-04-25,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,0,164.24489795918367,0.6,0.6,1.0,0.6,0.5,1
+598031,2013-04-26,,Kolkata,Eden Gardens,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab,bat,0,161.69117647058823,0.4307692307692308,0.4603174603174603,0.2,0.4,0.5,1
+598032,2013-04-27,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,0,157.9268292682927,0.484375,0.5,0.6,0.4,0.5,1
+598033,2013-04-27,,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,1,169.53225806451613,0.5522388059701493,0.5,0.6,0.8,0.5,1
+598034,2013-04-28,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,0,164.24489795918367,0.6056338028169014,0.4393939393939394,1.0,0.4,0.6363636363636364,1
+598036,2013-04-29,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,1,157.9268292682927,0.49230769230769234,0.4927536231884058,0.6,0.6,0.4,1
+598037,2013-04-29,,Mumbai,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,Mumbai Indians,bat,1,169.53225806451613,0.5588235294117647,0.453125,0.6,0.4,0.4,1
+598039,2013-05-01,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,0,158.75,0.42857142857142855,0.5652173913043478,0.4,0.6,0.5,1
+598040,2013-05-01,,Raipur,Shaheed Veer Narayan Singh International Stadium,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,bat,0,142.8,0.45454545454545453,0.43283582089552236,0.2,0.2,0.4,1
+598041,2013-05-02,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,1,164.24489795918367,0.6111111111111112,0.4461538461538462,1.0,0.4,0.6363636363636364,1
+598043,2013-05-03,,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,0,161.69117647058823,0.4264705882352941,0.5,0.2,0.6,0.45454545454545453,1
+598044,2013-05-04,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Delhi Daredevils,Delhi Daredevils,bat,0,158.75,0.5,0.4626865671641791,0.4,0.4,1.0,1
+598046,2013-05-05,,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,1,169.53225806451613,0.5571428571428572,0.6164383561643836,0.6,1.0,0.5833333333333334,1
+598064,2013-05-06,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab,field,1,164.36666666666667,0.4393939393939394,0.4857142857142857,0.2,0.4,0.5,1
+598049,2013-05-07,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Daredevils,Delhi Daredevils,bat,0,157.9268292682927,0.4925373134328358,0.45588235294117646,0.4,0.4,0.45454545454545453,1
+598050,2013-05-07,,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,1,169.53225806451613,0.5633802816901409,0.43478260869565216,0.8,0.4,0.8181818181818182,1
+598051,2013-05-08,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,1,158.75,0.5555555555555556,0.6081081081081081,0.6,0.8,0.0,0
+598052,2013-05-09,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,0,164.36666666666667,0.44776119402985076,0.5,0.4,0.6,0.3,0
+598054,2013-05-10,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Royal Challengers Bangalore,Delhi Daredevils,field,1,163.38709677419354,0.4492753623188406,0.4788732394366197,0.4,0.4,0.5,0
+598056,2013-05-11,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Sunrisers Hyderabad,Kings XI Punjab,field,1,164.36666666666667,0.4411764705882353,0.5,0.2,0.4,0.0,0
+598057,2013-05-12,,Ranchi,JSCA International Stadium Complex,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,1,145.5,0.42857142857142855,0.4861111111111111,0.4,0.4,0.45454545454545453,1
+598058,2013-05-12,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,1,157.9268292682927,0.5072463768115942,0.6133333333333333,0.8,0.8,0.3333333333333333,1
+598060,2013-05-13,,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,0,169.53225806451613,0.5694444444444444,0.5454545454545454,0.8,0.6,0.0,1
+598045,2013-05-14,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,0,164.1764705882353,0.4794520547945205,0.43478260869565216,0.2,0.2,0.45454545454545453,0
+598062,2013-05-14,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,bat,1,164.24489795918367,0.6052631578947368,0.44285714285714284,0.6,0.2,0.6363636363636364,1
+598063,2013-05-15,,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,0,169.53225806451613,0.5753424657534246,0.5142857142857142,0.8,0.8,0.5,1
+598028,2013-05-16,,Dharamsala,Himachal Pradesh Cricket Association Stadium,Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,0,172.71428571428572,0.44285714285714284,0.43661971830985913,0.4,0.2,0.5454545454545454,1
+598065,2013-05-17,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,1,158.75,0.5,0.5070422535211268,0.6,0.6,0.0,1
+598066,2013-05-18,,Dharamsala,Himachal Pradesh Cricket Association Stadium,Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,0,172.71428571428572,0.4507042253521127,0.581081081081081,0.6,0.8,0.5454545454545454,1
+598068,2013-05-18,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,0,164.1764705882353,0.47297297297297297,0.6103896103896104,0.2,0.6,0.38461538461538464,1
+598069,2013-05-19,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,0,158.75,0.5384615384615384,0.43661971830985913,0.6,0.4,0.0,1
+598070,2013-05-21,,Delhi,Feroz Shah Kotla,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,1,163.38709677419354,0.6025641025641025,0.5733333333333334,0.4,0.8,0.38461538461538464,1
+598071,2013-05-22,,Delhi,Feroz Shah Kotla,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,0,163.38709677419354,0.5,0.5714285714285714,0.6,0.6,0.5,1
+598072,2013-05-24,,Kolkata,Eden Gardens,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,0,161.69117647058823,0.5657894736842105,0.5068493150684932,0.6,0.6,0.5454545454545454,1
+598073,2013-05-26,,Kolkata,Eden Gardens,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,0,161.69117647058823,0.6075949367088608,0.5714285714285714,0.6,0.6,0.42857142857142855,0
+729279,2014-04-16,,Abu Dhabi,Sheikh Zayed Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,0,158.86206896551724,0.5769230769230769,0.4305555555555556,0.6,0.4,0.8333333333333334,0
+729281,2014-04-17,,,Sharjah Cricket Stadium,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,171.33333333333334,0.4305555555555556,0.48,0.0,0.4,0.45454545454545453,0
+729283,2014-04-18,,Abu Dhabi,Sheikh Zayed Stadium,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,1,158.86206896551724,0.6,0.4583333333333333,0.4,0.6,0.6666666666666666,0
+729285,2014-04-18,,Abu Dhabi,Sheikh Zayed Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,0,158.86206896551724,0.5333333333333333,0.5,0.6,0.4,0.3333333333333333,0
+729287,2014-04-19,,,Dubai International Cricket Stadium,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,1,166.72727272727272,0.4868421052631579,0.569620253164557,0.6,0.4,0.46153846153846156,1
+729289,2014-04-19,,,Dubai International Cricket Stadium,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,bat,1,166.72727272727272,0.4383561643835616,0.4246575342465753,0.6,0.0,0.5454545454545454,0
+729291,2014-04-20,,,Sharjah Cricket Stadium,Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,field,0,171.33333333333334,0.5066666666666667,0.4657534246575342,0.4,0.8,0.7272727272727273,0
+729293,2014-04-21,,Abu Dhabi,Sheikh Zayed Stadium,Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,bat,1,158.86206896551724,0.5925925925925926,0.43243243243243246,0.4,0.2,0.6666666666666666,1
+729295,2014-04-22,,,Sharjah Cricket Stadium,Kings XI Punjab,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,171.33333333333334,0.47297297297297297,0.5,1.0,0.4,0.0,1
+729297,2014-04-23,,,Dubai International Cricket Stadium,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,1,166.72727272727272,0.5,0.5975609756097561,0.4,0.4,0.38461538461538464,0
+729299,2014-04-24,,,Sharjah Cricket Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,1,171.33333333333334,0.4935064935064935,0.43243243243243246,0.6,0.4,0.5,0
+729301,2014-04-25,,,Dubai International Cricket Stadium,Sunrisers Hyderabad,Delhi Daredevils,Sunrisers Hyderabad,bat,1,166.72727272727272,0.47058823529411764,0.4266666666666667,0.4,0.2,1.0,1
+729303,2014-04-25,,,Dubai International Cricket Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,0,166.72727272727272,0.6024096385542169,0.5625,0.6,0.4,0.4,1
+729305,2014-04-26,,Abu Dhabi,Sheikh Zayed Stadium,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,1,158.86206896551724,0.4935064935064935,0.48717948717948717,0.4,0.6,0.45454545454545453,1
+729307,2014-04-26,,Abu Dhabi,Sheikh Zayed Stadium,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders,field,1,158.86206896551724,0.44,0.48,0.6,1.0,0.5454545454545454,0
+729309,2014-04-27,,,Sharjah Cricket Stadium,Delhi Daredevils,Mumbai Indians,Mumbai Indians,bat,0,171.33333333333334,0.42105263157894735,0.5555555555555556,0.2,0.4,0.5,1
+729311,2014-04-27,,,Sharjah Cricket Stadium,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,1,171.33333333333334,0.5,0.6071428571428571,0.4,0.6,0.0,0
+729313,2014-04-28,,,Dubai International Cricket Stadium,Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab,field,1,166.72727272727272,0.4868421052631579,0.4810126582278481,1.0,0.6,0.5833333333333334,1
+729315,2014-04-29,,Abu Dhabi,Sheikh Zayed Stadium,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,0,158.86206896551724,0.4342105263157895,0.5,0.4,0.4,0.5,0
+729317,2014-04-30,,,Dubai International Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,1,166.72727272727272,0.5487804878048781,0.47368421052631576,0.2,0.2,0.5,0
+733971,2014-05-02,,Ranchi,JSCA International Stadium Complex,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,1,145.5,0.611764705882353,0.42857142857142855,0.8,0.4,0.6666666666666666,1
+733973,2014-05-03,,Mumbai,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,Kings XI Punjab,bat,0,169.53225806451613,0.5421686746987951,0.4935064935064935,0.0,1.0,0.4166666666666667,1
+733975,2014-05-03,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Rajasthan Royals,Rajasthan Royals,field,0,163.38709677419354,0.42857142857142855,0.5063291139240507,0.4,0.6,0.5,0
+733977,2014-05-04,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,1,164.1764705882353,0.475,0.5,0.4,0.4,0.5,1
+733979,2014-05-05,,Ahmedabad,"Sardar Patel Stadium, Motera",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,0,164.54545454545453,0.5125,0.4230769230769231,0.6,0.2,0.5384615384615384,1
+733981,2014-05-05,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Chennai Super Kings,Chennai Super Kings,field,0,163.38709677419354,0.4230769230769231,0.6162790697674418,0.4,1.0,0.3076923076923077,0
+733983,2014-05-06,,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,169.53225806451613,0.5476190476190477,0.48148148148148145,0.2,0.4,0.5,1
+733985,2014-05-07,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils,bat,1,163.38709677419354,0.4177215189873418,0.4177215189873418,0.2,0.2,0.5,0
+733987,2014-05-07,,Cuttack,Barabati Stadium,Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,field,0,173.66666666666666,0.48717948717948717,0.6206896551724138,0.8,1.0,0.38461538461538464,1
+733989,2014-05-08,,Ahmedabad,"Sardar Patel Stadium, Motera",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,1,164.54545454545453,0.5185185185185185,0.47619047619047616,0.8,0.4,0.75,0
+733991,2014-05-09,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore,field,1,164.1764705882353,0.47560975609756095,0.4936708860759494,0.2,0.8,0.38461538461538464,0
+733993,2014-05-10,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,163.38709677419354,0.4125,0.5,0.2,0.6,0.0,0
+733995,2014-05-10,,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,0,169.53225806451613,0.5529411764705883,0.6136363636363636,0.4,0.8,0.5625,0
+733997,2014-05-11,,Cuttack,Barabati Stadium,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,0,173.66666666666666,0.5,0.425,0.8,0.2,0.5,0
+733999,2014-05-11,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,1,164.1764705882353,0.46987951807228917,0.5121951219512195,0.2,0.8,0.5,0
+734001,2014-05-12,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,1,158.75,0.5217391304347826,0.5465116279069767,0.6,0.4,0.6666666666666666,0
+734003,2014-05-13,,Ranchi,JSCA International Stadium Complex,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,0,145.5,0.6179775280898876,0.5180722891566265,0.8,0.8,0.6428571428571429,1
+734005,2014-05-13,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils,field,0,164.1764705882353,0.4642857142857143,0.4074074074074074,0.2,0.2,0.5833333333333334,1
+734007,2014-05-14,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,field,0,158.75,0.5,0.49382716049382713,0.6,0.6,0.6666666666666666,0
+734009,2014-05-14,,Cuttack,Barabati Stadium,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,1,173.66666666666666,0.43209876543209874,0.5517241379310345,0.4,0.6,0.23076923076923078,1
+734011,2014-05-15,,Ahmedabad,"Sardar Patel Stadium, Motera",Rajasthan Royals,Delhi Daredevils,Delhi Daredevils,field,0,164.54545454545453,0.5119047619047619,0.4024390243902439,0.6,0.0,0.5384615384615384,1
+734013,2014-05-18,,Ranchi,JSCA International Stadium Complex,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,1,145.5,0.6222222222222222,0.47058823529411764,0.8,0.4,0.5714285714285714,0
+734015,2014-05-18,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,1,158.75,0.48,0.43902439024390244,0.4,0.6,0.5,0
+734017,2014-05-19,,Ahmedabad,"Sardar Patel Stadium, Motera",Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,0,164.54545454545453,0.5176470588235295,0.5454545454545454,0.6,0.6,0.4166666666666667,0
+734019,2014-05-19,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kings XI Punjab,Kings XI Punjab,field,0,163.38709677419354,0.39759036144578314,0.5,0.0,0.6,0.4166666666666667,0
+734021,2014-05-20,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,0,158.75,0.46153846153846156,0.47674418604651164,0.4,0.4,0.3333333333333333,1
+734023,2014-05-20,,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,1,161.69117647058823,0.4457831325301205,0.6153846153846154,0.8,0.6,0.3076923076923077,1
+734025,2014-05-21,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,0,164.36666666666667,0.5060240963855421,0.550561797752809,0.8,0.6,0.5384615384615384,0
+734027,2014-05-22,,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,161.69117647058823,0.4523809523809524,0.47126436781609193,1.0,0.4,0.5384615384615384,1
+734029,2014-05-22,,Ranchi,JSCA International Stadium Complex,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,145.5,0.6086956521739131,0.48148148148148145,0.4,0.4,1.0,0
+734031,2014-05-23,,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,0,169.53225806451613,0.5555555555555556,0.39285714285714285,0.6,0.0,0.46153846153846156,1
+734033,2014-05-23,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,0,164.36666666666667,0.5,0.5116279069767442,0.6,0.4,0.3333333333333333,1
+734035,2014-05-24,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,0,164.1764705882353,0.4659090909090909,0.6021505376344086,0.4,0.4,0.4666666666666667,0
+734037,2014-05-24,,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,1,161.69117647058823,0.4588235294117647,0.5,1.0,0.4,0.6666666666666666,1
+734039,2014-05-25,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Delhi Daredevils,Kings XI Punjab,field,1,164.36666666666667,0.5058823529411764,0.38823529411764707,0.6,0.0,0.6153846153846154,1
+734041,2014-05-25,,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,1,169.53225806451613,0.5604395604395604,0.5057471264367817,0.8,0.4,0.6153846153846154,1
+734043,2014-05-27,,Kolkata,Eden Gardens,Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab,field,1,161.69117647058823,0.5116279069767442,0.46511627906976744,0.8,1.0,0.46153846153846156,0
+734045,2014-05-28,,Mumbai,Brabourne Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,1,180.6,0.6063829787234043,0.5652173913043478,0.4,0.8,0.47058823529411764,1
+734047,2014-05-30,,Mumbai,Wankhede Stadium,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,field,1,169.53225806451613,0.6105263157894737,0.5057471264367817,0.4,0.6,0.5714285714285714,0
+734049,2014-06-01,,Bangalore,M Chinnaswamy Stadium,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders,field,1,164.1764705882353,0.47126436781609193,0.5113636363636364,1.0,0.6,0.5714285714285714,1
+829705,2015-04-08,,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,1,161.69117647058823,0.4772727272727273,0.5591397849462365,1.0,0.8,0.2857142857142857,1
+829707,2015-04-09,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Delhi Daredevils,Delhi Daredevils,field,0,164.24489795918367,0.6041666666666666,0.38372093023255816,0.4,0.0,0.7142857142857143,1
+829709,2015-04-10,,Pune,Maharashtra Cricket Association Stadium,Kings XI Punjab,Rajasthan Royals,Kings XI Punjab,field,1,170.5,0.5056179775280899,0.5,0.6,0.2,0.38461538461538464,0
+829711,2015-04-11,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,1,164.24489795918367,0.6082474226804123,0.4827586206896552,0.6,0.4,0.75,1
+829713,2015-04-11,,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,161.69117647058823,0.48314606741573035,0.4606741573033708,1.0,0.4,0.5714285714285714,0
+829715,2015-04-12,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Rajasthan Royals,Rajasthan Royals,field,0,163.38709677419354,0.3793103448275862,0.5056179775280899,0.0,0.4,0.42857142857142855,0
+829717,2015-04-12,,Mumbai,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,Mumbai Indians,field,1,169.53225806451613,0.5531914893617021,0.5,0.6,0.4,0.5,0
+829719,2015-04-13,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,164.1764705882353,0.4666666666666667,0.4666666666666667,0.4,0.4,0.5,0
+829721,2015-04-14,,Ahmedabad,"Sardar Patel Stadium, Motera",Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,0,164.54545454545453,0.5111111111111111,0.5473684210526316,0.4,0.4,0.35714285714285715,1
+829725,2015-04-15,,Pune,Maharashtra Cricket Association Stadium,Kings XI Punjab,Delhi Daredevils,Kings XI Punjab,bat,1,170.5,0.5054945054945055,0.375,0.4,0.0,0.6428571428571429,0
+829727,2015-04-16,,Visakhapatnam,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,0,160.75,0.4838709677419355,0.5164835164835165,0.6,0.6,0.4,0
+829729,2015-04-17,,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,1,169.53225806451613,0.5416666666666666,0.6122448979591837,0.2,0.8,0.5,0
+829731,2015-04-18,,Visakhapatnam,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Sunrisers Hyderabad,Delhi Daredevils,Delhi Daredevils,bat,0,160.75,0.46875,0.38202247191011235,0.4,0.2,1.0,0
+829733,2015-04-18,,Pune,Maharashtra Cricket Association Stadium,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,0,170.5,0.5,0.4777777777777778,0.4,0.8,0.4,0
+829735,2015-04-19,,Ahmedabad,"Sardar Patel Stadium, Motera",Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,0,164.54545454545453,0.5217391304347826,0.6161616161616161,0.8,0.8,0.3333333333333333,1
+829737,2015-04-19,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,1,164.1764705882353,0.46153846153846156,0.5360824742268041,0.2,0.0,0.4666666666666667,0
+829739,2015-04-20,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,field,0,163.38709677419354,0.3888888888888889,0.4835164835164835,0.4,0.8,0.46153846153846156,0
+829741,2015-04-21,,Ahmedabad,"Sardar Patel Stadium, Motera",Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,field,0,164.54545454545453,0.5268817204301075,0.4946236559139785,1.0,0.2,0.6428571428571429,0
+829743,2015-04-22,,Visakhapatnam,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,0,160.75,0.45454545454545453,0.4891304347826087,0.2,0.8,0.25,1
+829745,2015-04-22,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,1,164.1764705882353,0.45652173913043476,0.61,0.2,0.6,0.4375,0
+829747,2015-04-23,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Mumbai Indians,Mumbai Indians,field,0,163.38709677419354,0.38461538461538464,0.5408163265306123,0.4,0.2,0.5,1
+829749,2015-04-24,,Ahmedabad,"Sardar Patel Stadium, Motera",Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,164.54545454545453,0.5212765957446809,0.45161290322580644,0.8,0.2,0.5384615384615384,0
+829751,2015-04-25,,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,1,169.53225806451613,0.5353535353535354,0.47058823529411764,0.2,0.4,0.5,1
+829753,2015-04-25,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,1,164.24489795918367,0.6138613861386139,0.5,0.8,0.4,0.5333333333333333,1
+829757,2015-04-26,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,163.38709677419354,0.391304347826087,0.4574468085106383,0.6,0.4,0.38461538461538464,0
+829759,2015-04-27,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Sunrisers Hyderabad,Kings XI Punjab,field,1,164.36666666666667,0.49473684210526314,0.45714285714285713,0.4,0.4,0.5,0
+829765,2015-04-28,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,0,164.24489795918367,0.6176470588235294,0.4838709677419355,0.8,0.6,0.6428571428571429,1
+829723,2015-04-30,,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,1,161.69117647058823,0.4787234042553192,0.6213592233009708,0.4,0.8,0.3333333333333333,1
+829767,2015-05-01,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils,field,1,163.38709677419354,0.3870967741935484,0.4895833333333333,0.6,0.2,0.4,1
+829769,2015-05-01,,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,0,169.53225806451613,0.54,0.5157894736842106,0.4,0.6,0.6,1
+829771,2015-05-02,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,1,164.1764705882353,0.4631578947368421,0.4842105263157895,0.4,0.6,0.4666666666666667,1
+829773,2015-05-02,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,0,158.75,0.4722222222222222,0.6153846153846154,0.4,0.6,0.2,1
+829775,2015-05-03,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Mumbai Indians,Mumbai Indians,bat,0,164.36666666666667,0.4845360824742268,0.5445544554455446,0.2,0.6,0.5333333333333333,0
+829777,2015-05-03,,Mumbai,Brabourne Stadium,Rajasthan Royals,Delhi Daredevils,Delhi Daredevils,field,0,180.6,0.5104166666666666,0.39361702127659576,0.4,0.6,0.6,1
+829779,2015-05-04,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,1,164.24489795918367,0.6095238095238096,0.46875,0.6,0.6,0.5882352941176471,1
+829781,2015-05-04,,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,161.69117647058823,0.4791666666666667,0.4864864864864865,0.4,0.6,0.6,1
+829783,2015-05-05,,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,Delhi Daredevils,bat,0,169.53225806451613,0.5490196078431373,0.3894736842105263,0.8,0.4,0.4666666666666667,1
+829785,2015-05-06,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,0,164.1764705882353,0.4639175257731959,0.47959183673469385,0.6,0.2,0.35714285714285715,1
+829761,2015-05-07,,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,bat,1,161.69117647058823,0.4845360824742268,0.3854166666666667,0.4,0.4,0.5714285714285714,1
+829787,2015-05-07,,Mumbai,Brabourne Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,1,180.6,0.5154639175257731,0.47368421052631576,0.4,0.6,0.6666666666666666,0
+829789,2015-05-08,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,1,164.24489795918367,0.6132075471698113,0.5533980582524272,0.6,0.8,0.5263157894736842,0
+829791,2015-05-09,,Kolkata,Eden Gardens,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab,bat,0,161.69117647058823,0.4897959183673469,0.47474747474747475,0.6,0.0,0.625,1
+829793,2015-05-09,,Raipur,Shaheed Veer Narayan Singh International Stadium,Delhi Daredevils,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,0,142.8,0.38144329896907214,0.48717948717948717,0.2,0.6,0.2,0
+829795,2015-05-10,,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,0,169.53225806451613,0.5576923076923077,0.46938775510204084,1.0,0.8,0.5625,0
+829797,2015-05-10,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,1,164.24489795918367,0.6074766355140186,0.5102040816326531,0.4,0.2,0.625,1
+829799,2015-05-11,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kings XI Punjab,Sunrisers Hyderabad,bat,1,158.75,0.5,0.47,0.8,0.0,0.6,1
+829801,2015-05-12,,Raipur,Shaheed Veer Narayan Singh International Stadium,Delhi Daredevils,Chennai Super Kings,Chennai Super Kings,bat,0,142.8,0.37755102040816324,0.6111111111111112,0.2,0.4,0.26666666666666666,1
+829803,2015-05-13,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,164.36666666666667,0.46534653465346537,0.47474747474747475,0.0,0.8,0.6,1
+829805,2015-05-14,,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,0,169.53225806451613,0.5523809523809524,0.494949494949495,0.8,0.8,0.6666666666666666,1
+829807,2015-05-15,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,1,158.75,0.5121951219512195,0.47,0.8,0.6,0.6,0
+829809,2015-05-16,,Chandigarh,"Punjab Cricket Association Stadium, Mohali",Kings XI Punjab,Chennai Super Kings,Kings XI Punjab,bat,1,164.36666666666667,0.47058823529411764,0.6055045871559633,0.2,0.4,0.4375,0
+829811,2015-05-16,,Mumbai,Brabourne Stadium,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,1,180.6,0.5050505050505051,0.49,0.2,0.6,0.5714285714285714,1
+829815,2015-05-17,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,1,158.75,0.5,0.5566037735849056,0.6,0.8,0.4,0
+829817,2015-05-19,,Mumbai,Wankhede Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,0,169.53225806451613,0.6090909090909091,0.5607476635514018,0.6,0.8,0.5,0
+829819,2015-05-20,,Pune,Maharashtra Cricket Association Stadium,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,1,170.5,0.4752475247524752,0.51,0.6,0.4,0.5,1
+829821,2015-05-22,,Ranchi,JSCA International Stadium Complex,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,1,145.5,0.6036036036036037,0.4803921568627451,0.4,0.8,0.6111111111111112,1
+829823,2015-05-24,,Kolkata,Eden Gardens,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,0,161.69117647058823,0.5648148148148148,0.6071428571428571,0.8,0.6,0.5238095238095238,1
+980903,2016-04-10,,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,field,1,161.69117647058823,0.48514851485148514,0.3838383838383838,0.6,0.2,0.6,1
+980907,2016-04-12,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,164.1764705882353,0.47572815533980584,0.4883720930232558,0.6,0.6,0.5,1
+980909,2016-04-13,,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,0,161.69117647058823,0.49019607843137253,0.5688073394495413,0.6,0.8,0.3125,0
+980913,2016-04-15,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils,field,1,163.38709677419354,0.38,0.46601941747572817,0.2,0.2,0.4375,1
+980915,2016-04-16,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,1,158.75,0.4772727272727273,0.4854368932038835,0.4,0.4,0.3333333333333333,0
+980921,2016-04-17,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils,field,0,164.1764705882353,0.4807692307692308,0.38613861386138615,0.6,0.4,0.6428571428571429,0
+980923,2016-04-18,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,1,158.75,0.4666666666666667,0.5727272727272728,0.2,1.0,0.3333333333333333,1
+980925,2016-04-19,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,0,169.94444444444446,0.46153846153846156,0.49038461538461536,0.2,0.4,0.35294117647058826,0
+980927,2016-04-20,,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,1,169.53225806451613,0.5675675675675675,0.47619047619047616,0.8,0.6,0.5294117647058824,1
+980933,2016-04-23,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Mumbai Indians,Mumbai Indians,field,0,163.38709677419354,0.39215686274509803,0.5714285714285714,0.6,0.8,0.5,1
+980935,2016-04-23,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kings XI Punjab,Sunrisers Hyderabad,field,1,158.75,0.4782608695652174,0.45714285714285713,0.2,0.2,0.6666666666666666,1
+980941,2016-04-25,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Mumbai Indians,Kings XI Punjab,field,1,169.94444444444446,0.4528301886792453,0.5663716814159292,0.2,0.6,0.5,0
+980947,2016-04-28,,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,1,169.53225806451613,0.5701754385964912,0.49523809523809526,0.6,0.6,0.7058823529411765,1
+980951,2016-04-30,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,field,0,163.38709677419354,0.39805825242718446,0.49056603773584906,0.8,0.6,0.375,1
+980953,2016-04-30,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,158.75,0.48936170212765956,0.4716981132075472,0.4,0.4,0.42857142857142855,1
+980959,2016-05-02,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,0,164.1764705882353,0.4672897196261682,0.48598130841121495,0.2,0.4,0.5,0
+980963,2016-05-04,,Kolkata,Eden Gardens,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab,field,0,161.69117647058823,0.49074074074074076,0.4485981308411215,0.6,0.0,0.6666666666666666,1
+980971,2016-05-07,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,0,169.94444444444446,0.4444444444444444,0.40384615384615385,0.0,0.8,0.5294117647058824,1
+980973,2016-05-08,,Visakhapatnam,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,1,160.75,0.5739130434782609,0.5,0.6,0.6,0.5714285714285714,0
+980977,2016-05-09,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab,field,1,169.94444444444446,0.44954128440366975,0.46296296296296297,0.2,0.2,0.625,0
+980981,2016-05-11,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,0,164.1764705882353,0.46788990825688076,0.5689655172413793,0.2,0.6,0.4444444444444444,0
+980983,2016-05-12,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Delhi Daredevils,Delhi Daredevils,field,0,158.75,0.5102040816326531,0.4,0.8,0.8,0.8333333333333334,0
+980985,2016-05-13,,Visakhapatnam,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Mumbai Indians,Kings XI Punjab,Mumbai Indians,bat,1,160.75,0.5726495726495726,0.44545454545454544,0.6,0.2,0.5294117647058824,0
+980991,2016-05-15,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Sunrisers Hyderabad,Kings XI Punjab,bat,1,169.94444444444446,0.45045045045045046,0.5,0.4,0.8,0.2857142857142857,0
+980993,2016-05-15,,Visakhapatnam,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,0,160.75,0.5677966101694916,0.4056603773584906,0.6,0.8,0.47058823529411764,1
+980995,2016-05-16,,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,161.69117647058823,0.4954128440366973,0.4636363636363636,0.6,0.2,0.5294117647058824,0
+980999,2016-05-18,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,0,164.1764705882353,0.46846846846846846,0.44642857142857145,0.4,0.4,0.4117647058823529,1
+981003,2016-05-20,,Raipur,Shaheed Veer Narayan Singh International Stadium,Delhi Daredevils,Sunrisers Hyderabad,Delhi Daredevils,field,1,142.8,0.40186915887850466,0.5098039215686274,0.6,0.8,0.2857142857142857,1
+981009,2016-05-22,,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,161.69117647058823,0.4909090909090909,0.5,0.4,0.6,0.7142857142857143,1
+981011,2016-05-22,,Raipur,Shaheed Veer Narayan Singh International Stadium,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,142.8,0.4074074074074074,0.4732142857142857,0.6,0.6,0.4,0
+981015,2016-05-25,,Delhi,Feroz Shah Kotla,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,0,163.38709677419354,0.49056603773584906,0.4954954954954955,0.4,0.6,0.25,1
+981019,2016-05-29,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,0,164.1764705882353,0.4778761061946903,0.5,0.8,0.4,0.5,0
+1082591,2017-04-05,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,158.75,0.509090909090909,0.47368421052631576,0.6,0.6,0.5555555555555556,1
+1082595,2017-04-08,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,Royal Challengers Bangalore,bat,1,181.92857142857142,0.46956521739130436,0.4036697247706422,0.6,0.4,0.625,1
+1082597,2017-04-09,,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,1,169.53225806451613,0.5714285714285714,0.49107142857142855,0.6,0.6,0.7222222222222222,1
+1082598,2017-04-10,,Indore,Holkar Cricket Stadium,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,0,167.5,0.4424778761061947,0.47413793103448276,0.4,0.6,0.5555555555555556,1
+1082600,2017-04-12,,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,1,169.53225806451613,0.575,0.5178571428571429,0.6,0.6,0.5,1
+1082601,2017-04-13,,Kolkata,Eden Gardens,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders,field,1,161.69117647058823,0.48672566371681414,0.4473684210526316,0.4,0.4,0.6842105263157895,1
+1082602,2017-04-14,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,0,164.1764705882353,0.4700854700854701,0.5785123966942148,0.4,0.8,0.42105263157894735,0
+1082604,2017-04-15,,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,161.69117647058823,0.49122807017543857,0.5087719298245614,0.4,0.6,0.6666666666666666,1
+1082605,2017-04-15,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils,bat,1,163.38709677419354,0.4,0.4434782608695652,0.4,0.4,0.4444444444444444,1
+1082608,2017-04-17,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils,bat,1,163.38709677419354,0.40540540540540543,0.4956521739130435,0.4,0.6,0.4117647058823529,0
+1082609,2017-04-17,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,field,0,158.75,0.5,0.4396551724137931,0.6,0.2,0.75,1
+1082611,2017-04-19,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Delhi Daredevils,Sunrisers Hyderabad,bat,1,158.75,0.5084745762711864,0.4017857142857143,0.6,0.4,0.625,1
+1082612,2017-04-20,,Indore,Holkar Cricket Stadium,Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,0,167.5,0.4358974358974359,0.5819672131147541,0.2,0.8,0.5,0
+1082614,2017-04-22,,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,0,169.53225806451613,0.5853658536585366,0.39823008849557523,1.0,0.2,0.5,1
+1082617,2017-04-23,,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,161.69117647058823,0.5,0.4661016949152542,0.6,0.2,0.5,1
+1082622,2017-04-28,,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,field,1,161.69117647058823,0.5042735042735043,0.39473684210526316,0.8,0.2,0.6111111111111112,1
+1082623,2017-04-28,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Sunrisers Hyderabad,Kings XI Punjab,field,1,169.94444444444446,0.4322033898305085,0.5166666666666667,0.2,0.6,0.2222222222222222,0
+1082626,2017-04-30,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Delhi Daredevils,Kings XI Punjab,field,1,169.94444444444446,0.42857142857142855,0.391304347826087,0.0,0.2,0.5263157894736842,1
+1082627,2017-04-30,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,0,158.75,0.5245901639344263,0.5084745762711864,0.6,1.0,0.3,1
+1082628,2017-05-01,,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,0,169.53225806451613,0.5887096774193549,0.46218487394957986,1.0,0.2,0.6,1
+1082630,2017-05-02,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Sunrisers Hyderabad,Delhi Daredevils,field,1,163.38709677419354,0.3879310344827586,0.532258064516129,0.0,0.8,0.3333333333333333,1
+1082633,2017-05-05,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore,field,1,164.1764705882353,0.4583333333333333,0.43333333333333335,0.2,0.2,0.42105263157894735,0
+1082635,2017-05-06,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Mumbai Indians,Delhi Daredevils,field,1,163.38709677419354,0.39316239316239315,0.592,0.2,1.0,0.47368421052631576,0
+1082636,2017-05-07,,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,0,164.1764705882353,0.45454545454545453,0.5042016806722689,0.0,0.8,0.47368421052631576,0
+1082638,2017-05-08,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,0,158.75,0.5238095238095238,0.5952380952380952,0.8,1.0,0.4444444444444444,1
+1082639,2017-05-09,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,0,169.94444444444446,0.4380165289256198,0.5083333333333333,0.4,0.8,0.3,1
+1082641,2017-05-11,,Mumbai,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,Mumbai Indians,field,1,169.53225806451613,0.5905511811023622,0.4426229508196721,0.8,0.6,0.5263157894736842,0
+1082644,2017-05-13,,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,1,161.69117647058823,0.5041322314049587,0.5859375,0.6,0.6,0.2631578947368421,0
+1082646,2017-05-14,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,0,163.38709677419354,0.3898305084745763,0.45081967213114754,0.2,0.0,0.35294117647058826,0
+1082648,2017-05-17,,Bangalore,M Chinnaswamy Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,0,164.1764705882353,0.53125,0.5,0.8,0.4,0.36363636363636365,0
+1082649,2017-05-19,,Bangalore,M Chinnaswamy Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,1,164.1764705882353,0.5891472868217055,0.5040650406504065,0.6,0.4,0.75,1
+1136561,2018-04-07,,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,0,169.53225806451613,0.5923076923076923,0.6017699115044248,0.6,0.4,0.5454545454545454,0
+1136562,2018-04-08,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Delhi Daredevils,Kings XI Punjab,field,1,169.94444444444446,0.44715447154471544,0.3865546218487395,0.8,0.2,0.55,1
+1136563,2018-04-08,,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,1,161.69117647058823,0.5,0.45528455284552843,0.4,0.2,0.55,1
+1136564,2018-04-09,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,1,158.75,0.5230769230769231,0.504950495049505,0.6,0.4,0.42857142857142855,1
+1136565,2018-04-10,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,1,164.24489795918367,0.6052631578947368,0.504,0.6,0.4,0.625,1
+1136566,2018-04-11,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Daredevils,Delhi Daredevils,field,0,157.9268292682927,0.5,0.38333333333333336,0.2,0.2,0.625,1
+1136567,2018-04-12,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,1,158.75,0.5303030303030303,0.5877862595419847,0.6,0.4,0.5,1
+1136568,2018-04-13,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore,field,1,181.92857142857142,0.45161290322580644,0.45161290322580644,0.2,1.0,0.4,1
+1136569,2018-04-14,,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,0,169.53225806451613,0.5833333333333334,0.38016528925619836,0.4,0.2,0.55,0
+1136570,2018-04-14,,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,161.69117647058823,0.5,0.5373134328358209,0.4,0.6,0.6666666666666666,0
+1136571,2018-04-15,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,1,181.92857142857142,0.456,0.5048543689320388,0.4,0.4,0.5333333333333333,0
+1136572,2018-04-15,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,field,0,169.94444444444446,0.448,0.6086956521739131,0.8,0.6,0.4117647058823529,1
+1136573,2018-04-16,,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Daredevils,Delhi Daredevils,field,0,161.69117647058823,0.49606299212598426,0.38524590163934425,0.4,0.2,0.631578947368421,1
+1136574,2018-04-17,,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,169.53225806451613,0.5789473684210527,0.4523809523809524,0.4,0.4,0.6190476190476191,1
+1136575,2018-04-18,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,0,157.9268292682927,0.5096153846153846,0.5,0.6,0.4,0.6,0
+1136576,2018-04-19,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Sunrisers Hyderabad,Kings XI Punjab,bat,1,169.94444444444446,0.4523809523809524,0.5441176470588235,0.8,0.8,0.2,1
+1136577,2018-04-20,,Pune,Maharashtra Cricket Association Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,0,170.5,0.603448275862069,0.5047619047619047,0.6,0.4,0.6470588235294118,1
+1136578,2018-04-21,,Kolkata,Eden Gardens,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab,field,0,161.69117647058823,0.5038759689922481,0.4566929133858268,0.6,0.8,0.6666666666666666,0
+1136579,2018-04-21,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,Royal Challengers Bangalore,field,1,181.92857142857142,0.44881889763779526,0.3821138211382114,0.4,0.2,0.6666666666666666,1
+1136580,2018-04-22,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,1,158.75,0.5362318840579711,0.6068376068376068,0.6,0.6,0.3333333333333333,0
+1136581,2018-04-22,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,0,157.9268292682927,0.5,0.582089552238806,0.4,0.4,0.375,1
+1136582,2018-04-23,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils,field,1,163.38709677419354,0.3790322580645161,0.4609375,0.2,0.8,0.42857142857142855,0
+1136583,2018-04-24,,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,1,169.53225806451613,0.5777777777777777,0.5285714285714286,0.2,0.6,0.45454545454545453,0
+1136584,2018-04-25,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,0,181.92857142857142,0.453125,0.6101694915254238,0.4,0.8,0.3684210526315789,0
+1136585,2018-04-26,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,field,0,158.75,0.5352112676056338,0.46511627906976744,0.6,0.8,0.7272727272727273,1
+1136586,2018-04-27,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,field,0,163.38709677419354,0.376,0.5,0.2,0.4,0.35,1
+1136587,2018-04-28,,Pune,Maharashtra Cricket Association Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,0,170.5,0.6134453781512605,0.5735294117647058,0.8,0.2,0.4782608695652174,0
+1136588,2018-04-29,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,0,157.9268292682927,0.5046728971962616,0.5416666666666666,0.6,0.6,0.5,0
+1136589,2018-04-29,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,0,181.92857142857142,0.4496124031007752,0.4961832061068702,0.4,0.4,0.42857142857142855,0
+1136590,2018-04-30,,Pune,Maharashtra Cricket Association Stadium,Chennai Super Kings,Delhi Daredevils,Delhi Daredevils,field,0,170.5,0.6083333333333333,0.38095238095238093,0.6,0.4,0.6875,1
+1136591,2018-05-01,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,0,181.92857142857142,0.4461538461538462,0.5766423357664233,0.2,0.4,0.36363636363636365,1
+1136592,2018-05-02,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Rajasthan Royals,Rajasthan Royals,field,0,163.38709677419354,0.3779527559055118,0.5,0.2,0.4,0.35294117647058826,1
+1136593,2018-05-03,,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,1,161.69117647058823,0.5,0.6115702479338843,0.6,0.8,0.35294117647058826,1
+1136594,2018-05-04,,Indore,Holkar Cricket Stadium,Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,0,167.5,0.46153846153846156,0.572463768115942,0.8,0.4,0.5,0
+1136595,2018-05-05,,Pune,Maharashtra Cricket Association Stadium,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,1,170.5,0.6065573770491803,0.45038167938931295,0.6,0.4,0.65,1
+1136596,2018-05-05,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Delhi Daredevils,Delhi Daredevils,bat,0,158.75,0.547945205479452,0.3828125,0.6,0.4,0.6,1
+1136597,2018-05-06,,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,0,169.53225806451613,0.5755395683453237,0.5037593984962406,0.4,0.6,0.7619047619047619,1
+1136598,2018-05-06,,Indore,Holkar Cricket Stadium,Kings XI Punjab,Rajasthan Royals,Kings XI Punjab,field,1,167.5,0.4580152671755725,0.4954128440366973,0.6,0.2,0.4,1
+1136599,2018-05-07,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,158.75,0.5540540540540541,0.44696969696969696,0.8,0.4,0.6,1
+1136600,2018-05-08,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kings XI Punjab,Rajasthan Royals,bat,1,157.9268292682927,0.4909090909090909,0.4621212121212121,0.2,0.6,0.5625,1
+1136601,2018-05-09,,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,1,161.69117647058823,0.5,0.5785714285714286,0.4,0.6,0.22727272727272727,0
+1136602,2018-05-10,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Sunrisers Hyderabad,Delhi Daredevils,bat,1,163.38709677419354,0.3798449612403101,0.56,0.4,1.0,0.36363636363636365,0
+1136603,2018-05-11,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,0,157.9268292682927,0.4954954954954955,0.6097560975609756,0.4,0.6,0.3333333333333333,1
+1136604,2018-05-12,,Indore,Holkar Cricket Stadium,Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab,field,1,167.5,0.45864661654135336,0.4962962962962963,0.4,0.4,0.36363636363636365,0
+1136605,2018-05-12,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,163.38709677419354,0.3769230769230769,0.44360902255639095,0.4,0.2,0.3157894736842105,0
+1136606,2018-05-13,,Pune,Maharashtra Cricket Association Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,1,170.5,0.6048387096774194,0.5657894736842105,0.4,1.0,0.7142857142857143,1
+1136607,2018-05-13,,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,0,169.53225806451613,0.5815602836879432,0.5,0.8,0.4,0.5882352941176471,0
+1136608,2018-05-14,,Indore,Holkar Cricket Stadium,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,167.5,0.4552238805970149,0.44776119402985076,0.2,0.4,0.5714285714285714,0
+1136609,2018-05-15,,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,1,161.69117647058823,0.5,0.504424778761062,0.6,0.6,0.4375,1
+1136610,2018-05-16,,Mumbai,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,Kings XI Punjab,field,0,169.53225806451613,0.5774647887323944,0.45185185185185184,0.6,0.2,0.5238095238095238,1
+1136611,2018-05-17,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,181.92857142857142,0.45185185185185184,0.5584415584415584,0.6,0.8,0.36363636363636365,1
+1136612,2018-05-18,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Chennai Super Kings,Chennai Super Kings,field,0,163.38709677419354,0.37404580152671757,0.608,0.2,0.6,0.29411764705882354,1
+1136613,2018-05-19,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,1,157.9268292682927,0.5,0.45588235294117646,0.6,0.6,0.5,1
+1136614,2018-05-19,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,1,158.75,0.5512820512820513,0.5036496350364964,0.6,0.6,0.38461538461538464,0
+1136615,2018-05-20,,Delhi,Feroz Shah Kotla,Delhi Daredevils,Mumbai Indians,Delhi Daredevils,bat,1,163.38709677419354,0.3787878787878788,0.5804195804195804,0.4,0.8,0.47619047619047616,1
+1136616,2018-05-20,,Pune,Maharashtra Cricket Association Stadium,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,field,1,170.5,0.6031746031746031,0.4485294117647059,0.4,0.2,0.5555555555555556,1
+1136617,2018-05-22,,Mumbai,Wankhede Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,0,169.53225806451613,0.5443037974683544,0.6062992125984252,0.4,0.6,0.25,0
+1136618,2018-05-23,,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,0,161.69117647058823,0.5072463768115942,0.5043478260869565,0.6,0.8,0.47058823529411764,1
+1136619,2018-05-25,,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,1,161.69117647058823,0.5107913669064749,0.5375,0.8,0.2,0.6428571428571429,0
+1136620,2018-05-27,,Mumbai,Wankhede Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,1,169.53225806451613,0.609375,0.5432098765432098,0.6,0.2,0.7777777777777778,1
+1175356,2019-03-23,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,1,164.24489795918367,0.6124031007751938,0.45255474452554745,0.8,0.6,0.6666666666666666,1
+1175357,2019-03-24,,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,1,161.69117647058823,0.5071428571428571,0.5365853658536586,0.8,0.2,0.6,1
+1175358,2019-03-24,,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,1,169.53225806451613,0.5763888888888888,0.5,0.6,0.5,0.5,0
+1175359,2019-03-25,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kings XI Punjab,Rajasthan Royals,field,1,157.9268292682927,0.5,0.44525547445255476,0.6,0.0,0.5882352941176471,0
+1175360,2019-03-26,,Delhi,Feroz Shah Kotla,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,1,163.38709677419354,1.0,0.6153846153846154,1.0,0.8,0.5,0
+1175361,2019-03-27,,Kolkata,Eden Gardens,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab,field,0,161.69117647058823,0.5106382978723404,0.4492753623188406,0.8,0.2,0.6521739130434783,1
+1175362,2019-03-28,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,1,181.92857142857142,0.4492753623188406,0.5724137931034483,0.6,0.4,0.391304347826087,0
+1175363,2019-03-29,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,0,158.75,0.5301204819277109,0.49572649572649574,0.2,0.4,0.5555555555555556,1
+1175364,2019-03-30,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Mumbai Indians,Kings XI Punjab,field,1,169.94444444444446,0.4460431654676259,0.5753424657534246,0.2,0.4,0.45454545454545453,1
+1175365,2019-03-30,,Delhi,Feroz Shah Kotla,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,1,163.38709677419354,0.5,0.5140845070422535,0.5,0.8,0.5,1
+1175366,2019-03-31,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,158.75,0.5357142857142857,0.4460431654676259,0.4,0.4,0.5833333333333334,1
+1175367,2019-03-31,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,0,164.24489795918367,0.6183206106870229,0.4915254237288136,1.0,0.2,0.631578947368421,1
+1175368,2019-04-01,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Delhi Capitals,Delhi Capitals,field,0,169.94444444444446,0.45,0.6666666666666666,0.4,0.6666666666666666,0.5,1
+1175369,2019-04-02,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,1,157.9268292682927,0.48739495798319327,0.44285714285714284,0.2,0.2,0.5294117647058824,1
+1175370,2019-04-03,,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,0,169.53225806451613,0.5714285714285714,0.6212121212121212,0.4,1.0,0.5416666666666666,1
+1175371,2019-04-04,,Delhi,Feroz Shah Kotla,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,163.38709677419354,0.5,0.5411764705882353,0.5,0.6,0.5,0
+1175372,2019-04-05,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,0,181.92857142857142,0.4397163120567376,0.5104895104895105,0.0,0.6,0.4090909090909091,0
+1178393,2019-04-06,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,1,164.24489795918367,0.6165413533834586,0.45390070921985815,0.8,0.6,0.5789473684210527,1
+1178394,2019-04-06,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,1,158.75,0.5465116279069767,0.5743243243243243,0.6,0.4,0.5833333333333334,0
+1178395,2019-04-07,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,0,181.92857142857142,0.43661971830985913,0.4,0.0,0.4,0.5,0
+1178396,2019-04-07,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,0,157.9268292682927,0.49166666666666664,0.5138888888888888,0.2,0.6,0.5,0
+1178397,2019-04-08,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Sunrisers Hyderabad,Kings XI Punjab,field,1,169.94444444444446,0.4507042253521127,0.5402298850574713,0.6,0.6,0.25,1
+1178398,2019-04-09,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,1,164.24489795918367,0.6194029850746269,0.5172413793103449,0.8,0.8,0.6111111111111112,1
+1178399,2019-04-10,,Mumbai,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,Mumbai Indians,field,1,169.53225806451613,0.5771812080536913,0.45454545454545453,0.6,0.6,0.5217391304347826,1
+1178400,2019-04-11,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,0,157.9268292682927,0.48760330578512395,0.6222222222222222,0.2,0.8,0.35,0
+1178401,2019-04-12,,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,0,161.69117647058823,0.5136986301369864,0.5,0.6,0.4,0.0,0
+1178402,2019-04-13,,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,0,169.53225806451613,0.58,0.48360655737704916,0.8,0.2,0.5555555555555556,0
+1178403,2019-04-13,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,169.94444444444446,0.4513888888888889,0.43356643356643354,0.6,0.0,0.5454545454545454,0
+1178404,2019-04-14,,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,0,161.69117647058823,0.5102040816326531,0.625,0.4,0.8,0.3684210526315789,0
+1178405,2019-04-14,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,1,158.75,0.5340909090909091,0.5714285714285714,0.6,0.6,1.0,0
+1178406,2019-04-15,,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,1,169.53225806451613,0.5761589403973509,0.4375,0.6,0.2,0.625,1
+1178407,2019-04-16,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,0,169.94444444444446,0.4482758620689655,0.4878048780487805,0.4,0.4,0.4444444444444444,1
+1178408,2019-04-17,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,0,158.75,0.5280898876404494,0.6277372262773723,0.4,0.8,0.2,1
+1178409,2019-04-18,,Delhi,Feroz Shah Kotla,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,0,163.38709677419354,0.625,0.5789473684210527,0.6,0.8,1.0,0
+1178410,2019-04-19,,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,1,161.69117647058823,0.5067567567567568,0.43448275862068964,0.4,0.2,0.6086956521739131,0
+1178411,2019-04-20,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,1,157.9268292682927,0.4838709677419355,0.5816993464052288,0.4,0.8,0.47368421052631576,1
+1178412,2019-04-20,,Delhi,Feroz Shah Kotla,Delhi Capitals,Kings XI Punjab,Delhi Capitals,field,1,163.38709677419354,0.5555555555555556,0.4520547945205479,0.6,0.4,0.0,1
+1178413,2019-04-21,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,1,158.75,0.5333333333333333,0.5033557046979866,0.4,0.2,0.375,1
+1178414,2019-04-21,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,0,181.92857142857142,0.4383561643835616,0.6231884057971014,0.4,0.8,0.3181818181818182,1
+1178415,2019-04-22,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,0,157.9268292682927,0.488,0.6,0.4,0.8,0.5,0
+1178416,2019-04-23,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,1,164.24489795918367,0.6187050359712231,0.5384615384615384,0.6,0.4,0.7272727272727273,1
+1178417,2019-04-24,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,0,181.92857142857142,0.4421768707482993,0.4489795918367347,0.6,0.4,0.4782608695652174,1
+1178418,2019-04-25,,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,0,161.69117647058823,0.5,0.48412698412698413,0.0,0.4,0.5263157894736842,0
+1178419,2019-04-26,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,1,164.24489795918367,0.6214285714285714,0.577922077922078,0.6,0.6,0.44,0
+1178420,2019-04-27,,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,1,157.9268292682927,0.4881889763779528,0.532608695652174,0.6,0.4,0.4,1
+1178421,2019-04-28,,Delhi,Feroz Shah Kotla,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,1,163.38709677419354,0.6363636363636364,0.44594594594594594,0.8,0.8,1.0,1
+1178422,2019-04-28,,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,0,161.69117647058823,0.4966887417218543,0.5806451612903226,0.0,0.6,0.21739130434782608,1
+1178423,2019-04-29,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,field,0,158.75,0.5268817204301075,0.44594594594594594,0.4,0.2,0.6923076923076923,1
+1178425,2019-05-01,,Chennai,"MA Chidambaram Stadium, Chepauk",Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,0,164.24489795918367,0.6170212765957447,0.6666666666666666,0.4,0.8,1.0,1
+1178426,2019-05-02,,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,1,169.53225806451613,0.5769230769230769,0.5319148936170213,0.6,0.6,0.46153846153846156,1
+1178427,2019-05-03,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,0,169.94444444444446,0.4429530201342282,0.5,0.2,0.2,0.3333333333333333,0
+1178428,2019-05-04,,Delhi,Feroz Shah Kotla,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,0,163.38709677419354,0.6153846153846154,0.4921875,0.6,0.6,1.0,1
+1178429,2019-05-04,,Bengaluru,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,1,181.92857142857142,0.4429530201342282,0.5263157894736842,0.6,0.4,0.38461538461538464,1
+1178430,2019-05-05,,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali",Kings XI Punjab,Chennai Super Kings,Kings XI Punjab,field,1,169.94444444444446,0.44,0.6197183098591549,0.2,0.4,0.4,1
+1178431,2019-05-05,,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,1,169.53225806451613,0.5796178343949044,0.5032679738562091,0.6,0.4,0.75,1
+1181764,2019-05-07,,Chennai,"MA Chidambaram Stadium, Chepauk",Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,0,164.24489795918367,0.5822784810126582,0.6153846153846154,0.6,0.4,0.5769230769230769,1
+1181766,2019-05-08,,Visakhapatnam,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,1,160.75,0.6428571428571429,0.5208333333333334,0.8,0.2,0.5,1
+1181767,2019-05-10,,Visakhapatnam,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,1,160.75,0.6111111111111112,0.6666666666666666,0.4,0.8,1.0,1
+1181768,2019-05-12,,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,1,158.75,0.5849056603773585,0.6137931034482759,0.8,0.4,0.5925925925925926,1
+1216492,2020-09-19,,Abu Dhabi,Sheikh Zayed Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,0,158.86206896551724,0.5875,0.6095890410958904,0.8,0.4,0.6071428571428571,0
+1216493,2020-09-20,,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Kings XI Punjab,Kings XI Punjab,field,0,166.72727272727272,0.625,0.44370860927152317,0.6,0.2,0.5,1
+1216534,2020-09-21,,Dubai,Dubai International Cricket Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,166.72727272727272,0.44666666666666666,0.5154639175257731,0.8,0.2,0.42857142857142855,1
+1216496,2020-09-22,,Sharjah,Sharjah Cricket Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,0,171.33333333333334,0.4883720930232558,0.6122448979591837,0.6,0.4,0.3333333333333333,1
+1216508,2020-09-23,,Abu Dhabi,Sheikh Zayed Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,0,158.86206896551724,0.5838509316770186,0.5,0.8,0.4,0.76,1
+1216510,2020-09-24,,Dubai,Dubai International Cricket Stadium,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,166.72727272727272,0.4407894736842105,0.4503311258278146,0.2,0.8,0.5,1
+1216539,2020-09-25,,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,0,166.72727272727272,0.6470588235294118,0.6081081081081081,0.6,0.4,0.0,1
+1216545,2020-09-26,,Abu Dhabi,Sheikh Zayed Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,1,158.86206896551724,0.5102040816326531,0.4967741935483871,0.2,0.4,0.4117647058823529,0
+1216527,2020-09-27,,Sharjah,Sharjah Cricket Stadium,Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,0,171.33333333333334,0.4444444444444444,0.49230769230769234,0.4,0.6,0.47368421052631576,0
+1216547,2020-09-28,,Dubai,Dubai International Cricket Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,0,166.72727272727272,0.4473684210526316,0.5864197530864198,0.6,0.8,0.36,1
+1216532,2020-09-29,,Abu Dhabi,Sheikh Zayed Stadium,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,0,158.86206896551724,0.5050505050505051,0.6666666666666666,0.0,0.8,0.3333333333333333,1
+1216504,2020-09-30,,Dubai,Dubai International Cricket Stadium,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,0,166.72727272727272,0.5,0.4961832061068702,0.6,0.8,0.5,1
+1216503,2020-10-01,,Abu Dhabi,Sheikh Zayed Stadium,Mumbai Indians,Kings XI Punjab,Kings XI Punjab,field,0,158.86206896551724,0.5828220858895705,0.44155844155844154,0.6,0.4,0.5416666666666666,1
+1216516,2020-10-02,,Dubai,Dubai International Cricket Stadium,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,1,166.72727272727272,0.51,0.6040268456375839,0.2,0.4,0.25,1
+1216514,2020-10-03,,Abu Dhabi,Sheikh Zayed Stadium,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,1,158.86206896551724,0.49242424242424243,0.45098039215686275,0.6,0.6,0.5555555555555556,0
+1216515,2020-10-03,,Sharjah,Sharjah Cricket Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,0,171.33333333333334,0.631578947368421,0.5031847133757962,0.6,0.6,1.0,1
+1216513,2020-10-04,,Dubai,Dubai International Cricket Stadium,Kings XI Punjab,Chennai Super Kings,Kings XI Punjab,bat,1,166.72727272727272,0.43870967741935485,0.6,0.4,0.2,0.42857142857142855,0
+1216538,2020-10-04,,Sharjah,Sharjah Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,1,171.33333333333334,0.5853658536585366,0.5148514851485149,0.6,0.4,0.5,1
+1216519,2020-10-05,,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,0,166.72727272727272,0.65,0.45454545454545453,0.6,0.8,1.0,1
+1216511,2020-10-06,,Abu Dhabi,Sheikh Zayed Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,1,158.86206896551724,0.5878787878787879,0.48872180451127817,0.6,0.4,0.5,1
+1216501,2020-10-07,,Abu Dhabi,Sheikh Zayed Stadium,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,1,158.86206896551724,0.5,0.6026490066225165,0.4,0.4,0.35,1
+1216542,2020-10-08,,Dubai,Dubai International Cricket Stadium,Sunrisers Hyderabad,Kings XI Punjab,Sunrisers Hyderabad,bat,1,166.72727272727272,0.5098039215686274,0.4358974358974359,0.4,0.2,0.7142857142857143,1
+1216500,2020-10-09,,Sharjah,Sharjah Cricket Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,0,171.33333333333334,0.6666666666666666,0.48507462686567165,0.8,0.4,1.0,1
+1216523,2020-10-10,,Abu Dhabi,Sheikh Zayed Stadium,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders,bat,1,158.86206896551724,0.5031446540880503,0.43312101910828027,0.6,0.2,0.68,1
+1216525,2020-10-10,,Dubai,Dubai International Cricket Stadium,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,1,166.72727272727272,0.45161290322580644,0.5986842105263158,0.6,0.2,0.34782608695652173,1
+1216507,2020-10-11,,Dubai,Dubai International Cricket Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,1,166.72727272727272,0.5145631067961165,0.48148148148148145,0.6,0.2,0.5454545454545454,0
+1216529,2020-10-11,,Abu Dhabi,Sheikh Zayed Stadium,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,1,158.86206896551724,0.6818181818181818,0.5903614457831325,0.8,0.8,0.5,0
+1216540,2020-10-12,,Sharjah,Sharjah Cricket Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,1,171.33333333333334,0.4551282051282051,0.50625,0.6,0.8,0.4166666666666667,1
+1216528,2020-10-13,,Dubai,Dubai International Cricket Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,1,166.72727272727272,0.5947712418300654,0.5096153846153846,0.2,0.6,0.6923076923076923,1
+1216543,2020-10-14,,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,1,166.72727272727272,0.6521739130434783,0.4852941176470588,0.6,0.2,1.0,1
+1216531,2020-10-15,,Sharjah,Sharjah Cricket Stadium,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore,bat,1,171.33333333333334,0.4585987261146497,0.43037974683544306,0.8,0.0,0.48,0
+1216526,2020-10-16,,Abu Dhabi,Sheikh Zayed Stadium,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,1,158.86206896551724,0.5031055900621118,0.592814371257485,0.6,0.8,0.23076923076923078,0
+1216509,2020-10-17,,Sharjah,Sharjah Cricket Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,1,171.33333333333334,0.5974025974025974,0.6666666666666666,0.4,0.8,0.75,0
+1216522,2020-10-17,,Dubai,Dubai International Cricket Stadium,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,1,166.72727272727272,0.48175182481751827,0.45569620253164556,0.2,0.6,0.5263157894736842,0
+1216512,2020-10-18,,Abu Dhabi,Sheikh Zayed Stadium,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,158.86206896551724,0.5,0.5047619047619047,0.4,0.4,0.6111111111111112,1
+1216517,2020-10-18,,Dubai,Dubai International Cricket Stadium,Mumbai Indians,Kings XI Punjab,Mumbai Indians,bat,1,166.72727272727272,0.5952380952380952,0.4339622641509434,1.0,0.2,0.56,0
+1216533,2020-10-19,,Abu Dhabi,Sheikh Zayed Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,1,158.86206896551724,0.5935483870967742,0.4782608695652174,0.4,0.2,0.6363636363636364,0
+1216546,2020-10-20,,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Kings XI Punjab,Delhi Capitals,bat,1,166.72727272727272,0.68,0.4375,0.8,0.4,0.6666666666666666,0
+1216494,2020-10-21,,Abu Dhabi,Sheikh Zayed Stadium,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,1,158.86206896551724,0.5030674846625767,0.4591194968553459,0.6,0.6,0.56,0
+1216518,2020-10-22,,Dubai,Dubai International Cricket Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,166.72727272727272,0.48201438848920863,0.5,0.4,0.2,0.5,0
+1216521,2020-10-23,,Sharjah,Sharjah Cricket Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,0,171.33333333333334,0.5897435897435898,0.591715976331361,0.2,0.8,0.41379310344827586,0
+1216497,2020-10-24,,Abu Dhabi,Sheikh Zayed Stadium,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,0,158.86206896551724,0.5,0.6538461538461539,0.4,0.6,0.0,1
+1216498,2020-10-24,,Dubai,Dubai International Cricket Stadium,Kings XI Punjab,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,166.72727272727272,0.4409937888198758,0.5046728971962616,0.6,0.4,0.26666666666666666,1
+1216541,2020-10-25,,Abu Dhabi,Sheikh Zayed Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,1,158.86206896551724,0.5941176470588235,0.4785714285714286,0.8,0.4,0.5238095238095238,0
+1216544,2020-10-25,,Dubai,Dubai International Cricket Stadium,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,1,166.72727272727272,0.4625,0.5859872611464968,0.8,0.2,0.375,0
+1216520,2020-10-26,,Sharjah,Sharjah Cricket Stadium,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab,field,0,171.33333333333334,0.503030303030303,0.4444444444444444,0.4,0.8,0.6923076923076923,0
+1216524,2020-10-27,,Dubai,Dubai International Cricket Stadium,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,0,166.72727272727272,0.5,0.6296296296296297,0.2,0.4,0.5,1
+1216499,2020-10-28,,Abu Dhabi,Sheikh Zayed Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,0,158.86206896551724,0.45962732919254656,0.5906432748538012,0.6,0.6,0.38461538461538464,0
+1216536,2020-10-29,,Dubai,Dubai International Cricket Stadium,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,0,166.72727272727272,0.5,0.5886075949367089,0.4,0.4,0.38095238095238093,0
+1216537,2020-10-30,,Abu Dhabi,Sheikh Zayed Stadium,Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,0,158.86206896551724,0.44785276073619634,0.48226950354609927,1.0,0.4,0.45,0
+1216502,2020-10-31,,Sharjah,Sharjah Cricket Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,171.33333333333334,0.4567901234567901,0.5045871559633027,0.4,0.4,0.4666666666666667,0
+1216535,2020-10-31,,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,0,166.72727272727272,0.6071428571428571,0.5930232558139535,0.4,0.6,0.3333333333333333,0
+1216506,2020-11-01,,Abu Dhabi,Sheikh Zayed Stadium,Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,field,0,158.86206896551724,0.4451219512195122,0.5911949685534591,0.8,0.4,0.4090909090909091,0
+1216530,2020-11-01,,Dubai,Dubai International Cricket Stadium,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,0,166.72727272727272,0.49700598802395207,0.4859154929577465,0.4,0.6,0.5238095238095238,1
+1216505,2020-11-02,,Abu Dhabi,Sheikh Zayed Stadium,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,0,158.86206896551724,0.4539877300613497,0.5862068965517241,0.4,0.2,0.0,0
+1216495,2020-11-03,,Sharjah,Sharjah Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,171.33333333333334,0.5953757225433526,0.509090909090909,0.6,0.6,0.5333333333333333,0
+1237177,2020-11-05,,Dubai,Dubai International Cricket Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,0,166.72727272727272,0.5919540229885057,0.6,0.6,0.2,0.75,1
+1237178,2020-11-06,,Abu Dhabi,Sheikh Zayed Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,0,158.86206896551724,0.45121951219512196,0.5135135135135135,0.2,0.8,0.4375,0
+1237180,2020-11-08,,Abu Dhabi,Sheikh Zayed Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,1,158.86206896551724,0.5806451612903226,0.5178571428571429,0.2,0.8,0.4,1
+1237181,2020-11-10,,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,1,166.72727272727272,0.59375,0.5942857142857143,0.4,0.6,0.2,0
